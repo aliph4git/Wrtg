@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>warung makan tegal</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            background-image: url("dark-wood.jpg");
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            font-family: Georgia, serif;
+            scroll-behavior: smooth;
+            overflow-anchor: none;
+        }
+        
+        .main-judul {
+            background-image: url(header.png);
+            padding-top: 0;
+			height: 130px;
+            margin: 0;
+            border: 1px solid rgb(104, 79, 79);
+        }
+
+        .navbar-atas {
+            cursor: pointer;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+        }
+
+        .navbar-atas:hover {
+            color: black;
+        }
+
+        ul {
+            background-color: rgb(173, 173, 173);
+            margin: 0;
+            height: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        p {
+            margin-top: 0;
+            margin-left: 10px;
+            text-align: justify;
+            letter-spacing: 2px;
+            font-size: 14px;
+            padding-right: 10px;
+            color: #211817;
+        }
+
+        img {
+            object-fit: cover;
+            width: 344px;
+            height: 484px;
+            border-radius: 10px;
+            margin-left: 0;
+            float: left;
+        }
+        
+        h3 {
+            margin-left: 15px;
+            width: 500px;
+            font-size: 25px;
+            margin-top: 0;
+            margin-bottom: 0;
+            color: rgb(205, 205, 205);
+            letter-spacing: 1.8px;
+            line-height: 0.9;
+        }
+
+        .main-judul {
+            text-indent: -9999px;
+        }
+
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            margin: 20px;
+            width: 940px;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container-navbar {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            font-size: 15px;
+            padding-left: 20px;
+            margin: 0;
+
+        } 
+
+        .container {
+            display:flex;
+            margin: 50px 0 0 30px;
+            background-color: #ffffff;
+            width: 870px;
+            border-radius: 20px;
+            padding-top: 20px;
+        }
+
+        .input {
+            height: 40px;
+            width: 233px;
+            background-color: #cb5d77;
+            padding-left: 20px;
+            border: none;
+            color: white;
+        }
+
+        .input:hover {
+            background-color: white;
+            border: 1px solid black;
+            color: black;
+        }
+
+        .cardBawah {
+            margin: 30px 0 20px 30px;
+            width: 280px;
+            height: 60px;
+            padding: 10px;
+            background-color: #cb5d77;
+        }
+
+        .cardBawah:hover {
+            background-color: white;
+            border: 1px solid black;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="wrapper">
+        <header>
+            <h2 class="main-judul">Warteg dan Berbagai Kuliner Indonesia</h2>
+            <nav>
+                <ul class="container-navbar">
+                    <a class="navbar-atas" href="index.html">beranda</a>
+                    <a class="navbar-atas" href="daftarMasakan.html">Daftar Masakan</a>
+                    <a class="navbar-atas" href="daftarMinuman.html">Daftar Minuman</a>
+                    <a class="navbar-atas" href="katering.html">Katering</a>
+                    <a class="navbar-atas" href="about.html">Tentang</a>
+                    <a class="navbar-atas" href="contact.html">Kontak</a>
+                </ul>
+            </nav>
+        </header>
+        
+        <section class="container">
+            <img src="kontak.jpg">
+            <section class="sub-card1">
+                <h3 style="color: black; font-size: 36px;">Mari jadikan santapan Anda berikutnya berkesan</h3>
+                <p>Sedang mempersiapkan reservasi untuk acara pribadi, atau sekedar memiliki pertanyaan? Kirimkan pesan kepasda kami dan tim kami akan segera merespon Anda.</p>
+                    <div style="display: flex; gap: 180px; margin: 0 0 10px 15px; ">
+                        <h5 style="margin: 0;">Nama Pertama</h5>
+                        <h5 style="margin: 0;">Nama terakhir</h5>
+                    </div>
+                    <div style="display: flex; margin: 0 20px 0 12px; gap: 53px;">
+                        <input style="display: none;">
+                        <input type="text" placeholder="Masukan Nama" class="input">
+                        <input type="text" placeholder="Masukan Nama" class="input">
+                    </div>
+
+                    <div style="display: flex; gap: 180px; margin: 18px 0 10px 15px; ">
+                        <h5 style="margin: 0;">Alamat Email</h5>
+                        <h5 style="margin: 0;">Nomor Telpon</h5>
+                    </div>
+                    <div style="display: flex; margin: 0 20px 0 12px; gap: 53px;">
+                        <input style="display: none;">
+                        <input type="text" placeholder="Masukan email" class="input">
+                        <input type="text" placeholder="Masukan Nomor" class="input">
+                    </div>
+
+                    <h5 style="margin: 18px 20px 10px 12px;">Pesan</h5>
+                    <textarea placeholder="Beri tahu kami bagaimana kami bisa membantu anda" class="input" style="margin: 0 0 0 12px; height: 70px; width: 520px;"></textarea>
+                    <button class="input" style="border: none; margin: 10px 0 0 10px; width: 523px; height: 50px; background-color: #cb5d77; color: rgb(228, 225, 225);">Kirim</button>
+            </section>
+        </section>
+        <section style="display: flex; gap: 20px;" >
+            <div class="cardBawah">
+                <h3 style="font-size: 20px;">Call Us</h3>
+                <h3 style="font-size: 20px;">+62 2322 2342 2324</h3>
+            </div>
+            <div class="cardBawah" style="margin-left: 0;">
+                <h3 style="font-size: 20px;">Email Us</h3>
+                <h3 style="font-size: 20px;">wrtgtgl@gmail.com</h3>
+            </div>
+            <div class="cardBawah" style="margin-left: 0;">
+                <h3 style="font-size: 20px;">Our Location</h3>
+                <h3 style="font-size: 20px;">123 Jl.123 Jakarta</h3>
+            </div>
+        </section>
+
+    </div>
+</body>
+</html>

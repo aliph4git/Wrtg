@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>about</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>warung makan tegal</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            background-image: url("dark-wood.jpg");
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            font-family: Georgia, serif;
+            scroll-behavior: smooth;
+            overflow-anchor: none;
+        }
+
+        img {
+            width: 200px;
+            height: 120px;
+            margin-top: 20px;
+            border-radius: 10px;
+        }
+        
+        .main-judul {
+            background-image: url(header.png);
+            padding-top: 0;
+			height: 130px;
+            margin: 0;
+            border: 1px solid rgb(104, 79, 79);
+        }
+
+        .navbar-atas {
+            cursor: pointer;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+        }
+
+        .navbar-atas:hover {
+            color: black;
+        }
+
+        h4 {
+            font-size: 20px;
+        }
+
+        h5 {
+            margin: 3px;
+        }
+
+        ul {
+            background-color: rgb(173, 173, 173);
+            margin: 0;
+            height: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        .main-judul {
+            text-indent: -9999px;
+        }
+
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            margin: 20px;
+            width: 940px;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container-navbar {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            font-size: 15px;
+            padding-left: 20px;
+            margin: 0;
+
+        } 
+
+        .card {
+            display: flex;
+            flex-direction: column;
+            justify-content: flex-start;
+            align-items: center;
+            margin: 20px 0 20px 0;
+            width: 250px;
+            height: 300px;
+            border: 1px solid black;
+            background-color: rgb(255, 190, 190);
+            text-decoration: none;
+            color: black;
+        }
+
+        .card:hover {
+            background-color: white;
+            border: 1px solid black;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="wrapper">
+        <header>
+            <h2 class="main-judul">Warteg dan Berbagai Kuliner Indonesia</h2>
+            <nav>
+                <ul class="container-navbar">
+                    <a class="navbar-atas" href="index.html">beranda</a>
+                    <a class="navbar-atas" href="daftarMasakan.html">Daftar Masakan</a>
+                    <a class="navbar-atas" href="daftarMinuman.html">Daftar Minuman</a>
+                    <a class="navbar-atas" href="katering.html">Katering</a>
+                    <a class="navbar-atas" href="about.html">Tentang</a>
+                    <a class="navbar-atas" href="contact.html">Kontak</a>
+                </ul>
+            </nav>
+        </header>
+        <section style="display: flex; gap: 35px;">
+            <a class="card" style="margin-left: 60px;" href="index.html#soto">
+                <img src="soto.jpg">
+                <h6 style="margin: 22px 0 0 0;">Makanan</h6>
+                <h4 style="margin: 2px 0 20px 0;">Soto</h4>
+                <h5>Porsi Kecil...................Rp10.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp14.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp16.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+            <a class="card" href="index.html#pecel">
+                <img src="pecel.jpg">
+                <h6 style="margin: 22px 0 0 0;">Makanan</h6>
+                <h4 style="margin: 2px 0 20px 0;">Nasi Pecel</h4>
+                <h5>Porsi Kecil...................Rp11.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp15.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp17.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+            
+           <a class="card" href="index.html#sayurSop">
+                <img src="sayurSop.jpg".jpg">
+                <h6 style="margin: 22px 0 0 0;">Makanan</h6>
+                <h4 style="margin: 2px 0 20px 0;">Saur Sop</h4>
+                <h5>Porsi Kecil...................Rp10.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp10.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp10.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+           </a>
+
+        </section>
+
+        <section style="display: flex; gap: 65px;">
+            <a class="card" style="margin-left: 30px;" href="index.html#sayurAsem">
+                <img src="sayurAsem.jpg">
+                <h6 style="margin: 22px 0 0 0;">Makanan</h6>
+                <h4 style="margin: 2px 0 20px 0;">Sayur Asem</h4>
+                <h5>Porsi Kecil...................Rp10.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp15.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp16.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+            <a class="card" href="index.html#sayurLodeh">
+                <img src="sayurLodeh.jpg">
+                <h6 style="margin: 22px 0 0 0;">Makanan</h6>
+                <h4 style="margin: 2px 0 20px 0;">Sayur Lodeh</h4>
+                <h5>Porsi Kecil...................Rp13.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp16.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp17.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+            <a class="card" href="index.html#sayurBayam">
+                <img src="sayurBayam.jpg">
+                <h6 style="margin: 22px 0 0 0;">Makanan</h6>
+                <h4 style="margin: 2px 0 20px 0;">Sayur Bayam</h4>
+                <h5>Porsi Kecil...................Rp11.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp13.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp15.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+        </section>
+
+        <section style="display: flex; gap: 35px;">
+            <a class="card" style="margin-left: 60px;" href="index.html#gadoGado">
+                <img src="gadoGado.jpg">
+                <h6 style="margin: 22px 0 0 0;">Makanan</h6>
+                <h4 style="margin: 2px 0 20px 0;">Gado Gado</h4>
+                <h5>Porsi Kecil...................Rp12.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp16.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp19.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+            <a class="card" href="index.html#birPletok">
+                <img src="birPletok.jpg">
+                <h6 style="margin: 22px 0 0 0;">Minuman</h6>
+                <h4 style="margin: 2px 0 20px 0;">Bir Pletok</h4>
+                <h5>Porsi Kecil...................Rp11.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp13.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp15.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+            
+           <a class="card" href="index.html#wedangUwuh">
+                <img src="wedanguwuh.jpg".jpg">
+                <h6 style="margin: 22px 0 0 0;">Minuman</h6>
+                <h4 style="margin: 2px 0 20px 0;">Wedang Uwuh</h4>
+                <h5>Porsi Kecil....................Rp7.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp10.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp13.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+           </a>
+
+        </section>
+
+        <section style="display: flex; gap: 65px;">
+            <a class="card" style="margin-left: 30px;" href="index.html#wedangRonde">
+                <img src="wedangRonde.jpg">
+                <h6 style="margin: 22px 0 0 0;">Minuman</h6>
+                <h4 style="margin: 2px 0 20px 0;">Wedang Ronde</h4>
+                <h5>Porsi Kecil...................Rp10.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang.................Rp12.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp15.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+            <a class="card" href="index.html#tehPoci">
+                <img src="tehPoci.jpg">
+                <h6 style="margin: 22px 0 0 0;">Minuman</h6>
+                <h4 style="margin: 2px 0 20px 0;">Teh Poci</h4>
+                <h5>Porsi Kecil....................Rp7.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang..................Rp9.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp13.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+            <a class="card" href="index.html#wedangSecang">
+                <img src="wedangSecang.jpg">
+                <h6 style="margin: 22px 0 0 0;">Minuman</h6>
+                <h4 style="margin: 2px 0 20px 0;">Wedang Secang</h4>
+                <h5>Porsi Kecil....................Rp7.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Sedang..................Rp9.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+                <h5>Porsi Besar...................Rp13.000,-</h5>
+                <hr/ style="margin: 0; border-top: 1px; width: 240px;">
+            </a>
+
+        </section>
+
+        
+
+        
+    </div>
+
+</body>
+</html>

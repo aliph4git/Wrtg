@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Makanan</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            background-image: url("dark-wood.jpg");
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            font-family: Georgia, serif;
+            scroll-behavior: smooth;
+            overflow-anchor: none;
+        }
+        
+        .main-judul {
+            background-image: url(header.png);
+            padding-top: 0;
+			height: 130px;
+            margin: 0;
+            border: 1px solid rgb(104, 79, 79);
+        }
+
+        .navbar-atas {
+            cursor: pointer;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+        }
+
+        .navbar-atas:hover {
+            color: black;
+        }
+
+        ul {
+            background-color: rgb(173, 173, 173);
+            margin: 0;
+            height: 30px;
+            display: flex;
+            align-items: center;
+        }
+        
+        article {
+            clear: both;
+			overflow: auto;
+			width: 940px;
+        }
+        
+        figure {
+            float: left;
+			width: 290px;
+			height: 220px;
+			padding: 5px;
+			margin: 20px;
+        }
+        
+        hgroup {
+            margin-top: 40px;
+            margin-right: 10px;
+        }
+
+        figure {
+				float: left;
+				width: 290px;
+				height: 220px;
+				padding: 5px;
+				margin: 20px;
+                border: 1px solid rgb(175, 172, 172);
+        }
+
+		h2 {
+			margin: 0;
+			padding: 0px;
+            color: rgb(97, 97, 97);
+            font-size: 25px;
+        }
+		h3 {
+			margin: 0px 0px 10px 0px;
+			color: #cb5d77;}
+
+        p {
+            margin-top: 0;
+        }
+
+        figcaption {
+            display: flex;
+            font-size:18px;
+            color: rgb(97, 97, 97);
+            padding-left: 10px;
+        }
+
+        img {
+            border: 1px solid rgb(175, 172, 172);
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .main-judul {
+            text-indent: -9999px;
+        }
+
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            margin: 20px;
+            width: 940px;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container-navbar {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            font-size: 15px;
+            padding-left: 20px;
+            margin: 0;
+
+        } 
+
+        .main-menu {
+            display: flex;
+        }
+
+        .sub-menu1 {
+            width: 100%;
+        }
+
+        .container-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .check {
+            display: flex;
+            justify-content: center;
+            width: 390px;
+            height: 50px;
+            padding-top: 10px;
+            font-size: 25px;
+            color: rgb(245, 245, 245);
+            background-color: #cb5d77;
+            font-family: Georgia, serif;
+            border-radius: 10px;
+            border: 1px solid rgb(133, 133, 133);
+            text-decoration: none;
+            transition: 0.3s ease-in-out;
+        }
+
+        .check:hover {
+            background-color: white;
+            color: black;
+        }
+
+        .harga {
+            display: flex;
+            margin-right: 0;                
+            width: 100px;
+            padding: 10px;
+            border: 1px solid rgb(100, 37, 37);                
+            border-radius: 10px;
+            background-color: #d85f7b;
+            color: white;
+            transition:  0.3s;
+        }
+        
+        .harga:hover {
+            background-color: white;
+            color: black;
+        }
+
+        .menuHarga{
+            display: flex;
+            gap: 20px;
+            cursor: pointer;
+        }
+
+        .pesan {
+            background-color: #cb5d77;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            height: 42px;
+            border: 1px solid rgb(156, 55, 55);  
+            text-decoration: none;    
+        }
+
+        .pesan:hover {
+            background-color: white;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="wrapper">
+        <header>
+            <h2 class="main-judul">Warteg dan Berbagai Kuliner Indonesia</h2>
+            <nav>
+                <ul class="container-navbar">
+                    <a class="navbar-atas" href="index.html">beranda</a>
+                    <a class="navbar-atas" href="daftarMasakan.html">Daftar Masakan</a>
+                    <a class="navbar-atas" href="daftarMinuman.html">Daftar Minuman</a>
+                    <a class="navbar-atas" href="katering.html">Katering</a>
+                    <a class="navbar-atas" href="about.html">Tentang</a>
+                    <a class="navbar-atas" href="contact.html">Kontak</a>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="main-menu">
+        <section class="sub-menu1">
+            <article>
+                <figure>
+                    <img id="soto" src="soto.jpg">
+                    <figcaption>Soto Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Masakan Soto</h2>
+                    <h3>Makanan Berkuah</h3>
+                    <p>Soto ayam adalah makanan khas Indonesia yang berupa sejenis sup ayam dengan kuah yang berwarna kekuningan.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+                <a class="check" href="https://id.wikipedia.org/wiki/Soto">cek lebih lanjut di internet</a>
+            </article>
+            <article>
+                <figure>
+                    <img id="pecel" src="pecel.jpg">
+                    <figcaption>Pecel Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Masakan Pecel</h2>
+                    <h3>Makanan dengan Bumbu Kacang</h3>
+                    <p>Pecel adalah makanan yang menggunakan bumbu sambal kacang sebagai bahan utamanya yang dicampur dengan aneka jenis sayuran.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+                <a class="check" href="https://id.wikipedia.org/wiki/Pecel">cek lebih lanjut di internet</a>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurSop" src="sayurSop.jpg">
+                    <figcaption>Sop Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Sop</h2>
+                    <h3>Makanan Berkuah Yang Segar</h3>
+                    <p>Hidangan sup bening khas rumahan Indonesia yang memadukan sayuran segar seperti wortel, kentang, buncis, kol, daun bawang, dan seledri</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+                <a class="check" href="https://en.wikipedia.org/wiki/Sayur_sop">cek lebih lanjut di internet</a>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurAsem" src="sayurAsem.jpg">
+                    <figcaption>Asem Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Asem</h2>
+                    <h3>Memakai bumbu asam khas Aceh</h3>
+                    <p>Hidangan berkuah segar khas Indonesia yang memadukan rasa asam, manis, gurih, dan kadang pedas dari aneka sayuran serta bumbu rempah.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+                <a class="check" href="https://en.wikipedia.org/wiki/Sayur_asem">cek lebih lanjut di internet</a>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurLodeh" src="sayurLodeh.jpg">
+                    <figcaption>Lodeh Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Lodeh</h2>
+                    <h3>Masakan khas Indonesia berkuah santan gurih</h3>
+                    <p>Masakan berkuah santan gurih berbumbu rempah khas Indonesia berisi paduan aneka sayuran, tempe, dan tahu</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+                <a class="check" href="https://en.wikipedia.org/wiki/Sayur_lodeh">cek lebih lanjut di internet</a>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurBayam" src="sayurBayam.jpg">
+                    <figcaption>SarBay Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Bayam</h2>
+                    <h3>masakan berkuah bening atau santan dari daun bayam</h3>
+                    <p>Masakan berkuah bening segar khas Indonesia berbahan dasar daun bayam dengan bumbu temu kunci, bawang merah, dan tambahan jagung manis.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+                <a class="check" href="https://en.wikipedia.org/wiki/Sayur_bayam">cek lebih lanjut di internet</a>
+            </article>
+            <article>
+                <figure>
+                    <img id="gadoGado" src="gadoGado.jpg">
+                    <figcaption>Gado Gado Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Gado-Gado</h2>
+                    <h3>hidangan "salad" khas indonesia</h3>
+                    <p>hidangan salad tradisional khas Indonesia yang memadukan aneka sayuran, tahu, tempe, telur rebus, kentang, serta potongan lontong </p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+                <a class="check" href="https://en.wikipedia.org/wiki/Gado-gado">cek lebih lanjut di internet</a>
+            </article>
+        </section>
+
+    </div>
+
+</body>
+</html>

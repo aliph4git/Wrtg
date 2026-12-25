@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>warung makan tegal</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 360px; 
+        }
+
+
+        body {
+            background-image: url("dark-wood.jpg");
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            font-family: Georgia, serif;
+        }
+        
+        .main-judul {
+            background-image: url(header.png);
+            padding-top: 0;
+			height: 130px;
+            margin: 0;
+            border: 1px solid rgb(104, 79, 79);
+        }
+
+        .navbar-atas {
+            cursor: pointer;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+        }
+
+        .navbar-atas:hover {
+            color: black;
+        }
+
+        ul {
+            background-color: rgb(173, 173, 173);
+            margin: 0;
+            height: 30px;
+            display: flex;
+            align-items: center;
+        }
+        
+        article {
+            clear: both;
+			overflow: auto;
+			width: 610px;
+        }
+        
+        figure {
+            float: left;
+			width: 290px;
+			height: 220px;
+			padding: 5px;
+			margin: 20px;
+        }
+        
+        hgroup {
+            margin-top: 40px;
+            margin-right: 10px;
+        }
+
+        figure {
+				float: left;
+				width: 290px;
+				height: 220px;
+				padding: 5px;
+				margin: 20px;
+                border: 1px solid rgb(175, 172, 172);
+        }
+
+		h2 {
+			margin: 0;
+			padding: 0px;
+            color: rgb(97, 97, 97);
+            font-size: 25px;
+        }
+		h3 {
+			margin: 0px 0px 10px 0px;
+			color: #cb5d77;}
+
+        p {
+            margin-top: 0;
+        }
+
+        figcaption {
+            display: flex;
+            font-size:18px;
+            color: rgb(97, 97, 97);
+            padding-left: 10px;
+        }
+
+        img {
+            border: 1px solid rgb(175, 172, 172);
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        aside {
+            width: 330px;
+            border: 1px solid rgb(227, 226, 226);
+        }
+
+        .main-judul {
+            text-indent: -9999px;
+        }
+
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            margin: 20px;
+            width: 940px;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container-navbar {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            font-size: 15px;
+            padding-left: 20px;
+            margin: 0;
+
+        } 
+
+        .main-menu {
+            display: flex;
+        }
+
+        .sub-menu1 {
+            width: 65%;
+        }
+
+        .sub-menu2 {
+            width: 35%;
+        }
+
+        .title-rightbar {
+            margin-left: 15px;
+            color: #cb5d77;
+        }
+
+        .container-nav {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .a-pop {
+            text-decoration: none;
+            color: #cb5d77;
+            font-size: 16px;
+            margin-left: 20px;
+            margin-right: 40px;
+            border-bottom: 1px solid rgb(196, 191, 191);
+            cursor: pointer;
+        }
+
+        .kontak {
+            margin-left: 20px;
+            margin-bottom: 0;
+            color: #cb5d77;
+        }
+
+        .note {
+            margin-left: 20px;
+        }
+
+        .harga {
+            display: flex;         
+            width: 100px;
+            padding: 10px;
+            border: 1px solid rgb(156, 55, 55);                
+            border-radius: 10px;
+            background-color: #cb5d77;
+            color: white;
+            transition: 0.3s ease-in-out;
+        }
+
+        .harga:hover {
+            background-color: white;
+            color: black;
+        }
+
+        .menuHarga{
+            display: flex;
+            gap: 20px;
+            cursor: pointer;
+        }
+
+        .pesan {
+            background-color: #cb5d77;
+            color: white;
+            padding: 10px;
+            border-radius: 10px;
+            height: 42px;
+            border: 1px solid rgb(156, 55, 55);  
+            text-decoration: none;    
+        }
+
+        .pesan:hover {
+            background-color: white;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <div class="wrapper">
+        <header>
+            <h2 class="main-judul">Warteg dan Berbagai Kuliner Indonesia</h2>
+            <nav>
+                <ul class="container-navbar">
+                    <a class="navbar-atas" href="index.html">beranda</a>
+                    <a class="navbar-atas" href="daftarMasakan.html">Daftar Masakan</a>
+                    <a class="navbar-atas" href="daftarMinuman.html">Daftar Minuman</a>
+                    <a class="navbar-atas" href="katering.html">Katering</a>
+                    <a class="navbar-atas" href="about.html">Tentang</a>
+                    <a class="navbar-atas" href="contact.html">Kontak</a>
+                </ul>
+            </nav>
+        </header>
+
+    <section class="main-menu">
+        <section class="sub-menu1">
+            <article>
+                <figure>
+                    <img src="soto.jpg">
+                    <figcaption>Soto Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Masakan Soto</h2>
+                    <h3>Makanan Berkuah</h3>
+                    <p>Soto ayam adalah makanan khas Indonesia yang berupa sejenis sup ayam dengan kuah yang berwarna kekuningan.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="pecel" src="pecel.jpg">
+                    <figcaption>Pecel Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Masakan Pecel</h2>
+                    <h3>Makanan dengan Bumbu Kacang</h3>
+                    <p>Pecel adalah makanan yang menggunakan bumbu sambal kacang sebagai bahan utamanya yang dicampur dengan aneka jenis sayuran.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurSop" src="sayurSop.jpg">
+                    <figcaption>Sop Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Sop</h2>
+                    <h3>Makanan Berkuah Yang Segar</h3>
+                    <p>Hidangan sup bening khas rumahan Indonesia yang memadukan sayuran segar seperti wortel, kentang, buncis, kol, daun bawang, dan seledri</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurAsem" src="sayurAsem.jpg">
+                    <figcaption>Asem Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Asem</h2>
+                    <h3>Memakai bumbu asam khas Aceh</h3>
+                    <p>Hidangan berkuah segar khas Indonesia yang memadukan rasa asam, manis, gurih, dan kadang pedas dari aneka sayuran serta bumbu rempah.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurLodeh" src="sayurLodeh.jpg">
+                    <figcaption>Lodeh Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Lodeh</h2>
+                    <h3>Masakan khas Indonesia berkuah santan gurih</h3>
+                    <p>Masakan berkuah santan gurih berbumbu rempah khas Indonesia berisi paduan aneka sayuran, tempe, dan tahu</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="sayurBayam" src="sayurBayam.jpg">
+                    <figcaption>SarBay Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Sayur Bayam</h2>
+                    <h3>masakan berkuah bening atau santan dari daun bayam</h3>
+                    <p>Masakan berkuah bening segar khas Indonesia berbahan dasar daun bayam dengan bumbu temu kunci, bawang merah, dan tambahan jagung manis.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="gadoGado" src="gadoGado.jpg">
+                    <figcaption>Gado Gado Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Gado-Gado</h2>
+                    <h3>hidangan "salad" khas indonesia</h3>
+                    <p>hidangan salad tradisional khas Indonesia yang memadukan aneka sayuran, tahu, tempe, telur rebus, kentang, serta potongan lontong </p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="birPletok" src="birPletok.jpg">
+                    <figcaption>Bir Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Bir Pletok (betawi)</h2>
+                    <h3>Bir Non-Alchohol</h3>
+                    <p>Minuman non-alkohol berwarna merah cerah dari kayu secang, jahe, serai, dan daun pandan—sering memancing rasa penasaran pelanggan karena namanya</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="wedangJahe" src="wedangJahe.jpg">
+                    <figcaption>Ginger Tea indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Wedang Jahe</h2>
+                    <h3>Seduhan jahe hangat untuk menghangatkan badan dan meredakan mual.</h3>
+                    <p> minuman tradisional Indonesia (terutama dari Jawa) berbahan dasar jahe yang direbus dan disajikan hangat atau panas untuk menghangatkan tubuh</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="wedangUwuh" src="wedangUwuh.jpg">
+                    <figcaption>Uwuh Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Wedang Uwuh</h2>
+                    <h3> minuman tradisional hangat khas Imogiri, Yogyakarta</h3>
+                    <p>Wedang uwuh dibuat dari rimpang jahe, daun manisjangan, daun pala, daun cengkih, cengkih, kayu secang dan gula batu.[</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="wedangRonde" src="wedangRonde.jpg">
+                    <figcaption>Ronde Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Wedang Ronde</h2>
+                    <h3>Minuman yang mengandung rasa pedas dengan bola kecil di dalamnya</h3>
+                    <p>minuman hangat tradisional khas Jawa Tengah yang memadukan kuah jahe manis-pedas dengan bola tepung ketan kenyal berisi kacang tanah</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="tehPoci" src="tehPoci.jpg">
+                    <figcaption>Poci Tea Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Teh Poci</h2>
+                    <h3>Teh yang diseduh secara khas dalam poci dan cangkir dari tanah liat</h3>
+                    <p>Minuman yang sangat disukai oleh masyarakat Tegal, Slawi, Pemalang, Brebes, dan sekitarnya.</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+            <article>
+                <figure>
+                    <img id="wedangSecang" src="wedangSecang.jpg">
+                    <figcaption>Secang Indonesia</figcaption>
+                </figure>
+                <hgroup>
+                    <h2>Wedang Secang</h2>
+                    <h3>minuman herbal tradisional khas Jawa</h3>
+                    <p>Minuman ini biasanya dipadukan dengan rempah hangat seperti jahe, serai, cengkeh, kayu manis, dan pemanis alami</p>
+                <div class="menuHarga">
+                    <p class="harga">Rp.xx.xxx,-</p>
+                    <a class="pesan" href="pemesanan.html">Pesan</a>
+                </div>
+                </hgroup>
+            </article>
+        </section>
+            <aside>
+                <section class="container-nav">
+                    <h1 class="title-rightbar">|Masakan Populer</h1>
+                    <a class="a-pop" href="#sayurSop">Sayur Sop</a>
+                    <a class="a-pop" href="#sayurAsem">Sayur Asem</a>
+                    <a class="a-pop" href="#sayurLodeh">Sayur Lodeh</a>
+                    <a class="a-pop" href="#sayurBayam">Sayur Bayam</a>
+                    <h1 class="title-rightbar">|Minuman Populer</h1>
+                    <a class="a-pop" href="#wedangJahe">Wedang Jahe</a>
+                    <a class="a-pop" href="#wedangUwuh">Wedang Uwuh</a>
+                    <a class="a-pop" href="#wedangRonde">wedang Ronde</a>
+                    <a class="a-pop" href="#tehPoci">Teh Poci</a>
+                    <h1 class="kontak">|Kontak</h1>
+                    <p class="note">Warung Makan Enak <br/> Hanya Di Indonesia</p>
+                    <a class="a-pop" style="padding-bottom: 5px;" href="https://wa.me/6281919487732">Contact: +62-819-1948-7732</a>
+                    <a class="a-pop" style="padding-bottom: 5px;">Email: wartegtegal@gmail.com</a>
+                    <a class="a-pop" style="padding-bottom: 5px;">Tiktok: @WarungWartegTegal</a>
+                    <a class="a-pop" style="padding-bottom: 5px;">Instagram: @WarungWartegTegal</a>
+                    <a class="a-pop" style="padding-bottom: 5px;">Facebook: @WarungWartegTegal</a>
+
+                </section>
+            </aside>
+    </section>
+    </div>
+
+</body>
+</html>

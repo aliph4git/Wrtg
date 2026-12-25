@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pemesanan</title>
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>warung makan tegal</title>
+
+    <style>
+
+        * {
+            box-sizing: border-box;
+        }
+
+        html, body {
+            background-image: url("dark-wood.jpg");
+            display: flex;
+            justify-content: center;
+            margin: 0;
+            font-family: Georgia, serif;
+            scroll-behavior: smooth;
+            overflow-anchor: none;
+        }
+        
+        .main-judul {
+            background-image: url(header.png);
+            padding-top: 0;
+			height: 130px;
+            margin: 0;
+            border: 1px solid rgb(104, 79, 79);
+        }
+
+        .navbar-atas {
+            cursor: pointer;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+        }
+
+        .navbar-atas:hover {
+            color: black;
+        }
+
+        ul {
+            background-color: rgb(173, 173, 173);
+            margin: 0;
+            height: 30px;
+            display: flex;
+            align-items: center;
+        }
+
+        p {
+            margin-top: 0;
+            margin-left: 10px;
+            text-align: justify;
+            letter-spacing: 2px;
+            font-size: 17px;
+            text-indent: 15px;
+            padding-right: 10px;
+        }
+
+        img {
+            border: 2px solid rgb(175, 172, 172);
+            object-fit: cover;
+            width: 230px;
+            height: 350px;
+            border-radius: 10px;
+            margin-left: 15px;
+            margin-bottom: 50px;
+            float: left;
+        }
+        
+        aside {
+            width: 100%;
+            border: 1px solid rgb(227, 226, 226);
+        }
+        
+        h3 {
+            margin-left: 15px;
+            width: 320px;
+            font-size: 29px;
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #cb5d77;
+            letter-spacing: 1.8px;
+            line-height: 0.9;
+        }
+
+        h1 {
+            font-size: 40px;
+            width: 100%;
+        }
+
+        h4 {
+            margin: 4px;
+            margin-left: 9px;
+        }
+
+        .main-judul {
+            text-indent: -9999px;
+        }
+
+        .wrapper {
+            display: flex;
+            justify-content: center;
+            flex-direction: column;
+            margin: 20px;
+            width: 940px;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .container-navbar {
+            display: flex;
+            gap: 20px;
+            list-style: none;
+            font-size: 15px;
+            padding-left: 20px;
+            margin: 0;
+
+        } 
+
+        .main-menu {
+            display: flex;
+        }
+
+        .sub-menu1 {
+            display: flex;
+            flex-direction: column;
+            width: 65%;
+        }
+        
+        .sub-menu2 {
+            width: 35%;
+        }
+        
+        input {
+            width: 280px;
+            height: 40px; 
+            border: none;
+            border-bottom: 4px solid rgb(119, 119, 119);
+            margin-left: 15px;
+            margin-bottom: 15px;
+            font-size: 22px;
+            margin-bottom: 0;
+            color: rgb(51, 51, 51);
+            font-weight: bold;
+        outline: none;
+        }
+
+        h5 {
+            color: white; 
+            font-weight: 1;
+            margin: 20px 0 8px 25px;
+        }
+
+        .card1 {
+            background-color: rgb(31, 31, 31);
+            width: 500px;
+            height: 500px;
+            margin-left: 30px; 
+            border-radius: 20px;
+        }
+
+        .d {
+            margin: 25px 0 15px 15px;
+            font-size: 30px;
+            transform: scaleY(1.9);
+            color: white;
+        }
+
+        .input2 {
+           background-color: transparent;
+           border: 2px solid rgb(88, 87, 87);
+           color: rgb(183, 183, 183);
+           border-radius: 20px;
+           padding: 10px;
+           font-size: 15px;
+           font-weight: 1;
+           width: 450px;
+        }
+
+        input:hover {
+            border-color: #cb5d77;
+        }
+
+        .card2 {
+            background-color: rgb(31, 31, 31);
+            width: 280px;
+            height: 100px;
+            margin-left: 10px; 
+            border-radius: 20px;
+            margin-bottom: 2px;
+        }
+
+    </style>
+</head>
+<body>
+    
+    <section class="wrapper">
+        <header>
+            <h2 class="main-judul">Warteg dan Berbagai Kuliner Indonesia</h2>
+            <nav>
+                <ul class="container-navbar">
+                    <a class="navbar-atas" href="index.html">beranda</a>
+                    <a class="navbar-atas" href="daftarMasakan.html">Daftar Masakan</a>
+                    <a class="navbar-atas" href="daftarMinuman.html">Daftar Minuman</a>
+                    <a class="navbar-atas" href="katering.html">Katering</a> 
+                    <a class="navbar-atas" href="about.html">Tentang</a>
+                    <a class="navbar-atas" href="contact.html">Kontak</a>
+                </ul>
+            </nav>
+        </header>
+
+        <section class="main-menu"> 
+            <section class="sub-menu1">
+                <h1>|Pemesanan</h1>
+                <section class="card1">
+                    <h4 class="d" style="margin-bottom: 0;">CONTACT</h4>
+                    <input style="visibility: hidden; height: 0;">
+                    <input type="text" class="input2" placeholder="Alamat Email">
+                    <hr/ style="width: 400px; margin-top: 20px; border-top: 1px;">
+                    <h4 class="d" style="margin-bottom: 0;">Alamat Tujuan</h4>
+                    <div style="display: flex; gap: 130px;">
+                        <h5>Nama Pertama</h5>
+                        <h5>Nama terakhir</h5>
+                    </div>
+                    <div style="display: flex; padding: 0 20px 0 0;">
+                        <input style="display: none;">
+                        <input type="text" class="input2" placeholder="Nama Pertamamu">
+                        <input type="text" class="input2" placeholder="Nama Terakhirmu">
+                    </div>
+                    <h5>Kota</h5>
+                    <input type="text" class="input2" placeholder="Ketik Kotamu">
+                    <h5>Alamat</h5>
+                    <input type="text" class="input2" placeholder="Ketik Alamatmu">
+
+                    <hr/ style="width: 280px; margin-top: 20px; border-top: 1px;">
+                    
+                </section>
+                <section style="display:flex;">
+                <a href="https://wa.me/6281919487732" class="card2" style="margin: 20px 0 0 30px; display:flex; justify-content: center; align-items: center; height: 70px;">
+                    <h4 class="d" style="font-family: georgia; font-size: 25px;">pesan</h4>
+                </a> 
+                <a href="index.html" class="card2" style="margin: 20px 20px 0 30px; display:flex; justify-content: center; align-items: center; text-decoration: none; height: 70px;">
+                    <h4 class="d" style="font-family: georgia; font-size: 25px;" >batalkan</h4>
+                </a> 
+                </section>
+                
+
+            </section>
+
+            
+        <section class="sub-menu2">
+        <aside>
+            <input style="visibility: hidden; height: 0;">
+            <input type="text" style="margin-top: 20px;" placeholder="Contoh: Nasi Pecel (jumlah)">
+            <h4>Informasi Pembelanjaan</h4>
+            <p>Menyediakan Informasi Pembelian anda</p>
+            <input type="text" placeholder="Contoh: Jl.() No.()">
+            <h4>kelengkapan lokasi</h4>
+            <p>Tentukan lokasi Anda Jika Take Away dan Akan Diantar, Jika Dine In ketik Dine In </p>
+            <h4 class="d" style="color: black;">Detail Menu</h4>
+            
+            <section class="card2" style="display: flex; align-items: center; margin-bottom: 10px;">
+                <div style="display: flex; flex-direction: column; margin-left: 10px;">
+                    <h2 style="color: white; margin: 0 0 6px ; font-weight: 1; font-size: 19px;">Makanan</h2>
+                    <h5 class="d" style="font-size: 16px; margin: 0;">Menu X</h5>
+                </div>
+                <div style="display: flex; flex-direction: column; margin-right: 10px; text-align: right; width: 150px; height: 100px;">
+                    <h2 style="color: white; margin: 0 0 6px ; font-weight: 1; font-size: 19px; margin-top: 27px;">x1</h2>
+                    <h5 class="d" style="font-size: 16px; margin: 0;">Rp23.000,-</h5>
+                </div>                
+            </section>
+            <section class="card2" style="display: flex; align-items: center;">
+                <div style="display: flex; flex-direction: column; margin-left: 10px;">
+                    <h2 style="color: white; margin: 0 0 6px ; font-weight: 1; font-size: 19px;">Minuman</h2>
+                    <h5 class="d" style="font-size: 16px; margin: 0;">Menu X</h5>
+                </div>
+                <div style="display: flex; flex-direction: column; margin-right: 10px; text-align: right; width: 150px; height: 100px;">
+                    <h2 style="color: white; margin: 0 0 6px ; font-weight: 1; font-size: 19px; margin-top: 27px;">x1</h2>
+                    <h5 class="d" style="font-size: 16px; margin: 0;">Rp15.000,-</h5>
+                </div>               
+            </section>
+
+            <hr/ style="width: 280px; margin-top: 20px; border-top: 1px;">
+            <h4 class="d" style="color: black; font-size: 20px;">Sub Total&emsp;&emsp;&emsp; Rp38.000,-</h4>
+            <h4 class="d" style="color: black; font-size: 20px;">Diskon&emsp;&emsp;&emsp;&emsp;&emsp;&emsp;&emsp; -</h4>
+            <hr/ style="width: 280px; margin-top: 20px; border-top: 1px;">
+            <h4 class="d" style="color: black; font-size: 20px;">Total&emsp;&emsp;&emsp;&emsp;&emsp; Rp38.000,-</h4>
+        </aside>
+        </section>
+        </section>
+     </section>
+    </div>
+</body>
+</html>
